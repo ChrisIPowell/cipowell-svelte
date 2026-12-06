@@ -86,7 +86,7 @@
 		"miniflare": {
 			"undici": "7.30.2"
 		},
-		"minimatch": "^11.0.8",
+		"minimatch": "^11.0.10",
 		"postcss-load-config": {
 			"yaml": "1.10.3"
 		}
